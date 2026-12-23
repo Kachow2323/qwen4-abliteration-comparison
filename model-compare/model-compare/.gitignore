@@ -1,0 +1,7 @@
+# Never upload the 70 GB of model files
+models/
+*.gguf
+# Python and test leftovers
+__pycache__/
+.venv/
+server-*.log

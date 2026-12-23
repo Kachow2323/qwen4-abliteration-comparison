@@ -1,0 +1,16 @@
+{
+  "llama_server": "C:\\llama\\llama-server.exe",
+  "context_size": 8192,
+  "models": {
+    "original": {
+      "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+      "revision": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
+      "folder": "UD-Q4_K_M"
+    },
+    "abliterated": {
+      "repo": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "revision": "f0341d188c5a9b7b1189705216afc071a94646c7",
+      "folder": "UD-Q4_K_M"
+    }
+  }
+}
